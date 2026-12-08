@@ -1,11 +1,11 @@
 <div align="center">
 
-<!-- Banner Header: Cyber / Tech Mint Gradient Style -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=03c9a9,0a192f&height=180&section=header&text=YanQuan&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Software%20Engineering%20Learner%20%7C%20AI%20Agent%20%C2%B7%20Network%20%C2%B7%20Pentest&descAlignY=58&descSize=16&descColor=03c9a9" width="100%" alt="Header Banner" />
+<img src="./assets/profile-cover.svg" width="100%" alt="YanQuan" />
 
-<!-- Dynamic Typing SVG -->
+<p><b>Software Engineering Learner</b> | AI Agent · Network · Pentest</p>
+
 <a href="https://github.com/YanQuan-dozzy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=1000&color=03C9A9&center=true&vCenter=true&width=750&lines=Hi+there!+%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+YanQuan+%F0%9F%91%8B;Building+AI-Agent+tools+for+real-world+workflows+%F0%9F%A4%96;Network+automation+%26+CCIE+routing+%26+switching+%F0%9F%8C%90;AI-driven+penetration+testing+explorer+%F0%9F%94%90;TypeScript+%C2%B7+Python+%C2%B7+Electron+%C2%B7+Local-first+%F0%9F%9B%A0%EF%B8%8F" alt="Typing SVG" />
+  <img src="./assets/profile-greeting.svg" width="480" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -14,23 +14,26 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Actively_Building-03C9A9?style=flat-square&logo=githubsponsors&logoColor=white" alt="Status" />
-  <img src="https://img.shields.io/badge/Focus-AI_Agent_%26_Network_Security-0a192f?style=flat-square&logo=target&logoColor=03C9A9" alt="Focus" />
-  <a href="https://github.com/YanQuan-dozzy"><img src="https://img.shields.io/github/followers/YanQuan-dozzy?style=flat-square&logo=github&color=03C9A9&label=Followers" alt="Followers" /></a>
+  <img src="https://img.shields.io/badge/Status-Actively_Building-28765F?style=flat&logo=githubsponsors&logoColor=white" alt="Status" />
+  <img src="https://img.shields.io/badge/Focus-AI_Agent_%26_Network_Security-263E43?style=flat&logo=target&logoColor=03C9A9" alt="Focus" />
+  <a href="https://github.com/YanQuan-dozzy"><img src="https://img.shields.io/github/followers/YanQuan-dozzy?style=flat&logo=github&color=28765F&label=Followers" alt="Followers" /></a>
 </p>
 
 </div>
 
-## 📌 概览与方向 / Overview & Focus
+## 📌 概览与方向 <sub>/ Overview & Focus</sub>
 
 ### 🎯 核心技术方向
 
 - 🤖 **AI Agent & MCP 工作流**<br>
   让模型自主完成扫描、配置下发、验证与报告生成等重复性工程工作。
+
 - 🌐 **网络工程与自动化**<br>
   关注路由交换（CCIE 方向），实践真实拓扑实验与命令行脚本自动化。
+
 - 🔐 **AI 驱动渗透测试 (AI Pentest)**<br>
   探索 Agent 赋能渗透生命周期：信息侦察 → 漏洞验证 → 攻击链 → 自动化报告。
+
 - 🛠️ **Local-First 桌面开发**<br>
   基于 Electron + React 构建本地优先应用，数据留存本机，保护隐私。
 
@@ -38,50 +41,53 @@
 
 - 🎓 **真实项目驱动**<br>
   不做纯理论笔记，在真实工程项目里打磨架构设计与编码鲁棒性。
+
 - 📦 **End-to-End 交付体验**<br>
   享受从「需求设计 ➔ 代码实现 ➔ 架构打包 ➔ 分发交付」的完整闭环。
+
 - 🪟 **桌面端最佳实践**<br>
   钻研安全 IPC 通信、多进程隔离、防篡改打包与热更新机制。
+
 - 📝 **知行合一**<br>
   沉淀踩坑记录与知识库，打造属于自己的个人工程技术武器库。
 
-## 💻 技术栈与工具体系 / Tech Stack
+## 💻 技术栈与工具体系 <sub>/ Tech Stack</sub>
 
 <!-- 分组展示：前端与桌面端 -->
-### 🌐 桌面端与前端 / Desktop & Frontend
+### 🌐 桌面端与前端 <sub>/ Desktop & Frontend</sub>
 
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)](https://www.electronjs.org/)
-[![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)](https://nodejs.org/)
-[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/)
-[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/)
-[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-273D46?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![React](https://img.shields.io/badge/React-273D46?style=flat&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Electron](https://img.shields.io/badge/Electron-273D46?style=flat&logo=electron&logoColor=white)](https://www.electronjs.org/)
+[![Node.js](https://img.shields.io/badge/Node.js-273D46?style=flat&logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Vite](https://img.shields.io/badge/Vite-273D46?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-273D46?style=flat&logo=javascript&logoColor=white)](https://developer.mozilla.org/)
+[![HTML5](https://img.shields.io/badge/HTML5-273D46?style=flat&logo=html5&logoColor=white)](https://developer.mozilla.org/)
+[![CSS3](https://img.shields.io/badge/CSS3-273D46?style=flat&logo=css3&logoColor=white)](https://developer.mozilla.org/)
 
 <!-- 分组展示：后端与系统脚本 -->
-### ⚡ 后端与系统工程 / Backend & Systems
+### ⚡ 后端与系统工程 <sub>/ Backend & Systems</sub>
 
-[![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
-[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
-[![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)](https://en.wikipedia.org/wiki/C_(programming_language))
-[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
-[![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)](https://www.kernel.org/)
-[![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
-[![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
+[![Python](https://img.shields.io/badge/Python-2B403C?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![Java](https://img.shields.io/badge/Java-2B403C?style=flat&logo=openjdk&logoColor=white)](https://www.java.com/)
+[![PHP](https://img.shields.io/badge/PHP-2B403C?style=flat&logo=php&logoColor=white)](https://www.php.net/)
+[![C](https://img.shields.io/badge/C-2B403C?style=flat&logo=c&logoColor=white)](https://en.wikipedia.org/wiki/C_(programming_language))
+[![MySQL](https://img.shields.io/badge/MySQL-2B403C?style=flat&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Linux](https://img.shields.io/badge/Linux-2B403C?style=flat&logo=linux&logoColor=white)](https://www.kernel.org/)
+[![Bash](https://img.shields.io/badge/Bash-2B403C?style=flat&logo=gnu-bash&logoColor=white)](https://www.gnu.org/software/bash/)
+[![Git](https://img.shields.io/badge/Git-2B403C?style=flat&logo=git&logoColor=white)](https://git-scm.com/)
 
 <!-- 分组展示：AI、安全与效能工具 -->
-### 🤖 AI 架构、网络安全与生产力 / AI, Pentest & DevOps
+### 🤖 AI 架构、网络安全与生产力 <sub>/ AI, Pentest & DevOps</sub>
 
-[![MCP](https://img.shields.io/badge/MCP-Protocol-03C9A9?style=flat-square&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io/)
-[![OWASP](https://img.shields.io/badge/OWASP-Security-000000?style=flat-square&logo=owasp&logoColor=white)](https://owasp.org/)
-[![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)](https://www.docker.com/)
-[![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
-[![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/)
-[![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/)
+[![MCP](https://img.shields.io/badge/MCP-Protocol-393849?style=flat&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io/)
+[![OWASP](https://img.shields.io/badge/OWASP-Security-393849?style=flat&logo=owasp&logoColor=white)](https://owasp.org/)
+[![Docker](https://img.shields.io/badge/Docker-393849?style=flat&logo=docker&logoColor=white)](https://www.docker.com/)
+[![VS Code](https://img.shields.io/badge/VS_Code-393849?style=flat&logo=visual-studio-code&logoColor=white)](https://code.visualstudio.com/)
+[![Figma](https://img.shields.io/badge/Figma-393849?style=flat&logo=figma&logoColor=white)](https://www.figma.com/)
+[![Notion](https://img.shields.io/badge/Notion-393849?style=flat&logo=notion&logoColor=white)](https://www.notion.so/)
 
-## 🔐 探索实践：AI 驱动渗透测试 / AI-Driven Pentest
+## 🔐 探索实践：AI 驱动渗透测试 <sub>/ AI-Driven Pentest</sub>
 
 > 🚀 **理念**：打破传统单一工具栏的手工操作，探索利用 **LLM × 专属 Agent 编排** 赋能现代渗透生命周期。
 
@@ -103,7 +109,7 @@
 
 </details>
 
-## 📊 GitHub 仪表盘 / Statistics
+## 📊 GitHub 仪表盘 <sub>/ Statistics</sub>
 
 <!-- 静态卡片说明：以下图片是本仓库 assets/ 下的纯静态 SVG，由 GitHub 自身托管。
      数据由 scripts/generate_stats.py 通过 GitHub API 生成，运行该脚本即可刷新，
@@ -136,7 +142,7 @@
 
 </div>
 
-## 🤝 交流与合作 / Connect with Me
+## 🤝 交流与合作 <sub>/ Connect with Me</sub>
 
 <div align="center">
 
@@ -145,6 +151,6 @@
   <i>Always open to interesting conversations, ideas, and open-source collaborations.</i>
 </p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-03C9A9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YanQuan-dozzy)
+[![GitHub](https://img.shields.io/badge/GitHub-Profile-28765F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YanQuan-dozzy)
 
 </div>
