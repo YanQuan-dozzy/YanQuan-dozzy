@@ -21,50 +21,34 @@
 
 </div>
 
----
+## 📌 概览与方向 / Overview & Focus
 
-### 📌 概览与方向 / Overview & Focus
+### 🎯 核心技术方向
 
-<!-- 双栏表格布局：左侧核心方向，右侧个人哲学 -->
-<table width="100%">
-<tr>
-<td width="50%" valign="top">
+- 🤖 **AI Agent & MCP 工作流**<br>
+  让模型自主完成扫描、配置下发、验证与报告生成等重复性工程工作。
+- 🌐 **网络工程与自动化**<br>
+  关注路由交换（CCIE 方向），实践真实拓扑实验与命令行脚本自动化。
+- 🔐 **AI 驱动渗透测试 (AI Pentest)**<br>
+  探索 Agent 赋能渗透生命周期：信息侦察 → 漏洞验证 → 攻击链 → 自动化报告。
+- 🛠️ **Local-First 桌面开发**<br>
+  基于 Electron + React 构建本地优先应用，数据留存本机，保护隐私。
 
-#### 🎯 核心技术方向
-- 🤖 **AI Agent & MCP 工作流**
-  - 让模型自主完成扫描、配置下发、验证与报告生成等重复性工程工作。
-- 🌐 **网络工程与自动化**
-  - 关注路由交换（CCIE 方向），实践真实拓扑实验与命令行脚本自动化。
-- 🔐 **AI 驱动渗透测试 (AI Pentest)**
-  - 探索 Agent 赋能渗透生命周期：信息侦察 → 漏洞验证 → 攻击链 → 自动化报告。
-- 🛠️ **Local-First 桌面开发**
-  - 基于 Electron + React 构建本地优先应用，数据留存本机，保护隐私。
+### 💡 工程与学习哲学
 
-</td>
-<td width="50%" valign="top">
+- 🎓 **真实项目驱动**<br>
+  不做纯理论笔记，在真实工程项目里打磨架构设计与编码鲁棒性。
+- 📦 **End-to-End 交付体验**<br>
+  享受从「需求设计 ➔ 代码实现 ➔ 架构打包 ➔ 分发交付」的完整闭环。
+- 🪟 **桌面端最佳实践**<br>
+  钻研安全 IPC 通信、多进程隔离、防篡改打包与热更新机制。
+- 📝 **知行合一**<br>
+  沉淀踩坑记录与知识库，打造属于自己的个人工程技术武器库。
 
-#### 💡 工程与学习哲学
-- 🎓 **真实项目驱动**
-  - 不做纯理论笔记，在真实工程项目里打磨架构设计与编码鲁棒性。
-- 📦 **End-to-End 交付体验**
-  - 享受从「需求设计 ➔ 代码实现 ➔ 架构打包 ➔ 分发交付」的完整闭环。
-- 🪟 **桌面端最佳实践**
-  - 钻研安全 IPC 通信、多进程隔离、防篡改打包与热更新机制。
-- 📝 **知行合一**
-  - 沉淀踩坑记录与知识库，打造属于自己的个人工程技术武器库。
-
-</td>
-</tr>
-</table>
-
----
-
-### 💻 技术栈与工具体系 / Tech Stack
-
-<div align="center">
+## 💻 技术栈与工具体系 / Tech Stack
 
 <!-- 分组展示：前端与桌面端 -->
-<p><b>🌐 桌面端与前端 / Desktop & Frontend</b></p>
+### 🌐 桌面端与前端 / Desktop & Frontend
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
@@ -76,7 +60,7 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/)
 
 <!-- 分组展示：后端与系统脚本 -->
-<p><b>⚡ 后端与系统工程 / Backend & Systems</b></p>
+### ⚡ 后端与系统工程 / Backend & Systems
 
 [![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
 [![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://www.java.com/)
@@ -88,7 +72,7 @@
 [![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)](https://git-scm.com/)
 
 <!-- 分组展示：AI、安全与效能工具 -->
-<p><b>🤖 AI 架构、网络安全与生产力 / AI, Pentest & DevOps</b></p>
+### 🤖 AI 架构、网络安全与生产力 / AI, Pentest & DevOps
 
 [![MCP](https://img.shields.io/badge/MCP-Protocol-03C9A9?style=flat-square&logo=anthropic&logoColor=white)](https://modelcontextprotocol.io/)
 [![OWASP](https://img.shields.io/badge/OWASP-Security-000000?style=flat-square&logo=owasp&logoColor=white)](https://owasp.org/)
@@ -97,11 +81,7 @@
 [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)](https://www.figma.com/)
 [![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)](https://www.notion.so/)
 
-</div>
-
----
-
-### 🔐 探索实践：AI 驱动渗透测试 / AI-Driven Pentest
+## 🔐 探索实践：AI 驱动渗透测试 / AI-Driven Pentest
 
 > 🚀 **理念**：打破传统单一工具栏的手工操作，探索利用 **LLM × 专属 Agent 编排** 赋能现代渗透生命周期。
 
@@ -123,9 +103,7 @@
 
 </details>
 
----
-
-### 📊 GitHub 仪表盘 / Statistics
+## 📊 GitHub 仪表盘 / Statistics
 
 <!-- 静态卡片说明：以下图片是本仓库 assets/ 下的纯静态 SVG，由 GitHub 自身托管。
      数据由 scripts/generate_stats.py 通过 GitHub API 生成，运行该脚本即可刷新，
@@ -135,24 +113,18 @@
 
 <div align="center">
 
-<table border="0">
-  <tr>
-    <td align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg">
-        <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg" height="180" alt="GitHub Stats" />
-      </picture>
-    </td>
-    <td align="center" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-dark.svg">
-        <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg">
-        <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg" height="180" alt="Top Languages" />
-      </picture>
-    </td>
-  </tr>
-</table>
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg" width="416" alt="GitHub Stats" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg" width="278" alt="Top Languages" />
+  </picture>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-dark.svg">
@@ -164,9 +136,7 @@
 
 </div>
 
----
-
-### 🤝 交流与合作 / Connect with Me
+## 🤝 交流与合作 / Connect with Me
 
 <div align="center">
 
