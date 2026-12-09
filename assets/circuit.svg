@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="104" viewBox="0 0 800 104" aria-hidden="true">
+  <style>
+    .pulse { stroke-dasharray: 14 116; stroke-dashoffset: 16; }
+    @media (prefers-reduced-motion: no-preference) {
+      .pulse { animation: transmit 3.4s linear infinite; }
+      .reverse { animation-direction: reverse; animation-duration: 4.6s; }
+      .core { animation: breathe 3s ease-in-out infinite alternate; }
+    }
+    @keyframes transmit { to { stroke-dashoffset: -114; } }
+    @keyframes breathe { to { transform: translateY(-4px); } }
+  </style>
+  <defs>
+    <pattern id="grid" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#a4cec0" opacity=".32"/></pattern>
+    <path id="upper" d="M48 20h96l24 24h61l17-17h71l24 24h21 M75 34h47l24 24h91l17-17h54l23 23h28 M24 79h120l12-12h93l13 13h59l23-15h15"/>
+    <path id="lower" d="M441 47h30l24-24h73l19 19h65l19-19h91 M441 59h44l18-18h55l21 21h92l21-21h36 M441 70h33l15 15h83l10-10h113l13 10h66"/>
+  </defs>
+  <rect width="800" height="104" rx="12" fill="#132a2d"/>
+  <rect width="800" height="104" rx="12" fill="url(#grid)"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#436c62"><use href="#upper"/><use href="#lower"/></g>
+    <use href="#upper" class="pulse" stroke="#93e6c2" stroke-width="2.3"/>
+    <use href="#lower" class="pulse reverse" stroke="#f3ae80" stroke-width="2.3"/>
+  </g>
+  <g stroke="#71ad9b" stroke-linejoin="round">
+    <path d="m353 62 47-23 47 23-47 24z" fill="#193a38"/>
+    <path d="m353 56 47-23 47 23-47 24z" fill="#214a43"/>
+    <g class="core">
+      <path d="m353 48 47-24 47 24v5l-47 24-47-24z" fill="#25554c"/>
+      <path d="m353 48 47-24 47 24-47 24z" fill="#305d51"/>
+      <path d="m378 48 22-11 22 11-22 11z" fill="#afe6c8" stroke="none"/>
+      <path d="m394 48 6-3 6 3-6 3z" fill="#356054" stroke="none"/>
+    </g>
+  </g>
+</svg>

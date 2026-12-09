@@ -135,13 +135,24 @@ def fetch_data():
     }
 
 
+CARD_STYLE = """<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .signal { animation: travel 7s ease-in-out infinite alternate; }
+    .language-bar { transform-box: fill-box; transform-origin: left center; animation: grow 1.1s ease-out; }
+  }
+  @keyframes travel { to { stroke-dashoffset: -76; } }
+  @keyframes grow { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+</style>"""
+
+
 def header(width, height, theme, label):
     return (
         '<svg xmlns="http://www.w3.org/2000/svg" width="%d" height="%d" '
         'viewBox="0 0 %d %d" role="img" aria-label="%s">\n'
-        '<rect x="0" y="0" width="%d" height="%d" rx="8" fill="%s"/>\n'
+        '%s\n'
+        '<rect x="1" y="1" width="%d" height="%d" rx="12" fill="%s" stroke="%s"/>\n'
         % (width, height, width, height, esc(label, quote=True),
-           width, height, theme["bg"])
+           CARD_STYLE, width - 2, height - 2, theme["bg"], theme["line"])
     )
 
 
@@ -150,7 +161,9 @@ def title(text, theme, width):
         '<text x="22" y="31" font-family="%s" font-size="17" font-weight="700" '
         'fill="%s">%s</text>\n'
         '<line x1="22" y1="42" x2="%d" y2="42" stroke="%s" stroke-width="1"/>\n'
-        % (FONT, theme["title"], esc(text), width - 22, theme["line"])
+        '<line class="signal" x1="22" y1="42" x2="%d" y2="42" pathLength="100" '
+        'stroke="%s" stroke-width="2" stroke-linecap="round" stroke-dasharray="20 100"/>\n'
+        % (FONT, theme["title"], esc(text), width - 22, theme["line"], width - 22, theme["accent"])
     )
 
 
@@ -211,7 +224,7 @@ def svg_langs(data, theme):
             '<text x="%d" y="%d" text-anchor="end" font-family="%s" font-size="10" '
             'fill="%s">%s</text>\n'
             '<rect x="22" y="%d" width="276" height="6" rx="3" fill="%s"/>\n'
-            '<rect x="22" y="%d" width="%d" height="6" rx="3" fill="%s"/>\n'
+            '<rect class="language-bar" x="22" y="%d" width="%d" height="6" rx="3" fill="%s"/>\n'
             % (y + 1, FONT, theme["text"], esc(name),
                w - 22, y + 1, FONT, theme["muted"], esc(pct_text),
                y + 7, theme["track"],

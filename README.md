@@ -53,6 +53,8 @@
 
 ## 💻 技术栈与工具体系 <sub>/ Tech Stack</sub>
 
+<img src="./assets/circuit.svg" width="100%" alt="" />
+
 <!-- 分组展示：前端与桌面端 -->
 ### 🌐 桌面端与前端 <sub>/ Desktop & Frontend</sub>
 
@@ -91,12 +93,10 @@
 
 > 🚀 **理念**：打破传统单一工具栏的手工操作，探索利用 **LLM × 专属 Agent 编排** 赋能现代渗透生命周期。
 
-```text
-┌─────────────────┐       ┌─────────────────┐       ┌─────────────────┐       ┌─────────────────┐
-│  🔍 智能资产侦察  │ ────> │  🧪 漏洞自动验证  │ ────> │  ⛓️ 攻击链动态生成  │ ────> │  📑 报告与加固建议  │
-│ Reconnaissance  │       │  Vulnerability  │       │   Attack Chain  │       │ Remediation Rep │
-└─────────────────┘       └─────────────────┘       └─────────────────┘       └─────────────────┘
-```
+1. 🔍 **智能资产侦察** <sub>Reconnaissance</sub>
+2. 🧪 **漏洞自动验证** <sub>Vulnerability</sub>
+3. ⛓️ **攻击链动态生成** <sub>Attack Chain</sub>
+4. 📑 **报告与加固建议** <sub>Remediation Rep</sub>
 
 <details>
 <summary><b>🔍 点击展开：AI 渗透工作流核心设计点</b></summary>
@@ -154,3 +154,5 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-28765F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YanQuan-dozzy)
 
 </div>
+
+<img src="./assets/tide.svg" width="100%" alt="" />
