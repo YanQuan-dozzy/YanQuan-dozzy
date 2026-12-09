@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/a7d205f0e73aa56a5e6312e0c945e30e6c095da9/assets/profile-cover.svg" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
+<img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/b1a850127f1ba7c7c171a99ae6d8eda932222135/assets/profile-cover.svg" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
 
 <div align="center">
 
