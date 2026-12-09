@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-cover.svg" width="100%" alt="YanQuan" />
+<img src="./assets/profile-cover.svg?v=2" width="100%" alt="YanQuan" />
 
 <p><b>Software Engineering Learner</b> | AI Agent · Network · Pentest</p>
 
@@ -121,21 +121,21 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg">
-    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg" width="416" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg?v=2">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg?v=2" width="416" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg">
-    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg" width="278" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-dark.svg?v=2">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg?v=2">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg?v=2" width="278" alt="Top Languages" />
   </picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg">
-  <img alt="Profile Summary" src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg" width="700">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg?v=2">
+  <img alt="Profile Summary" src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg?v=2" width="700">
 </picture>
 
 <sub>Static SVGs hosted in this repository · no third-party service required</sub>
