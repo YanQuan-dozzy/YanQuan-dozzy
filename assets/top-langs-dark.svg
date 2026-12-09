@@ -24,7 +24,7 @@
 <rect x="22" y="111" width="276" height="6" rx="3" fill="#2b4942"/>
 <rect class="language-bar" x="22" y="111" width="62" height="6" rx="3" fill="#8ccab4"/>
 <text x="22" y="128" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#f1f3eb">Python</text>
-<text x="298" y="128" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#b8ccc2">9.1%</text>
+<text x="298" y="128" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="10" fill="#b8ccc2">9.2%</text>
 <rect x="22" y="134" width="276" height="6" rx="3" fill="#2b4942"/>
 <rect class="language-bar" x="22" y="134" width="25" height="6" rx="3" fill="#e0c69f"/>
 <text x="22" y="151" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#f1f3eb">Kotlin</text>
