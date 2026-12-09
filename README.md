@@ -1,11 +1,15 @@
-<img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-cover.svg" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
+<img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/a7d205f0e73aa56a5e6312e0c945e30e6c095da9/assets/profile-cover.svg" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
 
-<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-greeting.svg" width="460" alt="Hi there! 你好，我是 YanQuan" /></a>
+<div align="center">
+
+<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/a7d205f0e73aa56a5e6312e0c945e30e6c095da9/assets/profile-greeting.svg" width="460" alt="Hi there! 你好，我是 YanQuan" /></a>
 
 <p><b>专注于把 LLM 接进真实的工程场景，打造「离线可用、隐私优先、下载即用」的本地自动化工具</b><br>
   <sub>Turning ideas into practical, local-first tools for networking, agent workflows and security.</sub></p>
 
 <a href="https://github.com/YanQuan-dozzy"><img src="./assets/profile-status.svg" width="552" alt="Status: Actively Building · Focus: AI Agent &amp; Network Security · Followers" /></a>
+
+</div>
 
 ## <img src="./assets/icons/focus.svg" width="24" height="24" alt="" /> 概览与方向 <sub>/ Overview & Focus</sub>
 
@@ -76,8 +80,10 @@
 
 > **理念**：打破传统单一工具栏的手工操作，探索利用 **LLM × 专属 Agent 编排** 赋能现代渗透生命周期。
 
+<div align="center">
+
 <table>
-<tr>
+<tr align="left">
   <td width="205" valign="top"><b>1. 智能资产侦察</b><br><sub>Recon&shy;nais&shy;sance</sub></td>
   <td width="205" valign="top"><b>2. 漏洞自动验证</b><br><sub>Vul&shy;nera&shy;bility</sub></td>
   <td width="205" valign="top"><b>3. 攻击链动态生成</b><br><sub>Attack Chain</sub></td>
@@ -85,8 +91,10 @@
 </tr>
 </table>
 
+</div>
+
 <details>
-<summary><b>点击展开：AI 渗透工作流核心设计点</b></summary>
+<summary align="center"><b>点击展开：AI 渗透工作流核心设计点</b></summary>
 <br>
 
 1. **Recon 侦察阶段**：通过 Agent 解析网络拓扑与指纹信息，自动剪枝无效目标。
@@ -125,7 +133,7 @@
 
 ## <img src="./assets/icons/connect.svg" width="24" height="24" alt="" /> 交流与合作 <sub>/ Connect with Me</sub>
 
-<p>
+<p align="center">
   非常欢迎探讨 <b>AI Agent 工具开发、网络工程（CCIE/自动化）与 AI 渗透测试</b>，期待与志同道合的开发者共同交流！<br>
   <i>Always open to interesting conversations, ideas, and open-source collaborations.</i>
 </p>
