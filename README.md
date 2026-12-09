@@ -141,4 +141,4 @@
   <i>Always open to interesting conversations, ideas, and open-source collaborations.</i>
 </p>
 
-<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/b2ccd32757442da30afb1eaa11338094545dc8ce/assets/tide.svg" width="100%" alt="GitHub Profile" /></a>
+<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/74220588bbc23f447ed4c6b47bdd29c6b8780574/assets/tide.svg" width="100%" alt="GitHub Profile" /></a>
