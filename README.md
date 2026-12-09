@@ -130,8 +130,6 @@
   <img alt="Profile Summary" src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-details-light.svg" width="786">
 </picture>
 
-<sub>Static SVGs hosted in this repository · no third-party service required</sub>
-
 </div>
 
 ## <img src="./assets/icons/connect.svg" width="24" height="24" alt="" /> 交流与合作 <sub>/ Connect with Me</sub>
