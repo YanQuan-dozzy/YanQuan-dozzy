@@ -8,11 +8,11 @@
     @media (prefers-color-scheme: dark) { .line { fill: #98dfc3; } }
     @media (prefers-reduced-motion: reduce) { .line { animation: none; } .l0 { opacity: 1; } }
   </style>
-  <g text-anchor="start" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="15">
-    <text class="line l0" x="2" y="26">Hi there! 你好，我是 YanQuan</text>
-    <text class="line l1" x="2" y="26">Building AI-Agent tools for real-world workflows</text>
-    <text class="line l2" x="2" y="26">Network automation &amp; CCIE routing &amp; switching</text>
-    <text class="line l3" x="2" y="26">AI-driven penetration testing explorer</text>
-    <text class="line l4" x="2" y="26">TypeScript · Python · Electron · Local-first</text>
+  <g text-anchor="middle" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="15">
+    <text class="line l0" x="240" y="26">Hi there! 你好，我是 YanQuan</text>
+    <text class="line l1" x="240" y="26">Building AI-Agent tools for real-world workflows</text>
+    <text class="line l2" x="240" y="26">Network automation &amp; CCIE routing &amp; switching</text>
+    <text class="line l3" x="240" y="26">AI-driven penetration testing explorer</text>
+    <text class="line l4" x="240" y="26">TypeScript · Python · Electron · Local-first</text>
   </g>
 </svg>
