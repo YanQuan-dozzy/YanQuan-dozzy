@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="278" viewBox="0 0 1024 278" role="img" aria-labelledby="title">
-  <title id="title">YanQuan</title>
+  <title id="title">YanQuan — Software Engineering Learner | AI Agent · Network · Pentest</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
       .sculpture { animation: tilt 12s ease-in-out infinite alternate; }
@@ -125,7 +125,8 @@
     <path d="M63 63h53" stroke="#a2e7ce" stroke-width="4"/>
     <circle cx="127" cy="63" r="2.5" fill="#f3a577"/>
     <text x="55" y="181" fill="#f7f3e6" font-family="Georgia, 'Liberation Serif', serif" font-size="116" font-style="italic" letter-spacing="-6">YanQuan</text>
-    <g fill="none" stroke="#80b2a4">
+    <text x="65" y="213" fill="#c1dfd2" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="15">Software Engineering Learner | AI Agent · Network · Pentest</text>
+    <g transform="translate(0 18)" fill="none" stroke="#80b2a4">
       <path class="meter" d="M67 219h36" stroke="#f6b281" stroke-width="2.5"/>
       <path d="M67 219h318" opacity=".4"/>
       <path d="M67 215v8m8-6v4m8-4v4m8-4v4m8-4v4m8-4v4m8-6v8"/>

@@ -34,30 +34,23 @@ from html import escape as esc
 API = "https://api.github.com"
 USERNAME = os.environ.get("STATS_USERNAME", "YanQuan-dozzy")
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-FONT = "Verdana,Geneva,DejaVu Sans,sans-serif"
+FONT = "system-ui,Segoe UI,sans-serif"
+SERIF = "Georgia,Liberation Serif,serif"
 
 THEMES = {
     "light": {
-        "bg": "#ffffff", "title": "#028f7a", "text": "#24292f",
-        "muted": "#57606a", "track": "#eaeef2", "accent": "#03c9a9",
-        "line": "#d0d7de",
+        "bg": "#173431", "title": "#f7f3e6", "text": "#f1f3eb",
+        "muted": "#c0d2c9", "track": "#35564e", "accent": "#abe4c6",
+        "line": "#42675b",
     },
     "dark": {
-        "bg": "#0d1117", "title": "#03c9a9", "text": "#c9d1d9",
-        "muted": "#8b949e", "track": "#21262d", "accent": "#03c9a9",
-        "line": "#30363d",
+        "bg": "#102825", "title": "#f7f3e6", "text": "#f1f3eb",
+        "muted": "#b8ccc2", "track": "#2b4942", "accent": "#abe4c6",
+        "line": "#36594f",
     },
 }
 
-LANG_COLORS = {
-    "TypeScript": "#3178c6", "JavaScript": "#f1e05a", "Python": "#3572A5",
-    "Java": "#b07219", "PHP": "#4F5D95", "C": "#555555", "C++": "#f34b7d",
-    "C#": "#178600", "Go": "#00ADD8", "Rust": "#dea584", "Ruby": "#701516",
-    "Shell": "#89e051", "HTML": "#e34c26", "CSS": "#563d7c", "Vue": "#41b883",
-    "Kotlin": "#A97BFF", "Swift": "#F05138", "Dart": "#00B4AB",
-    "Jupyter Notebook": "#DA5B0B", "PowerShell": "#012456", "Lua": "#000080",
-    "Assembly": "#33AA00", "Other": "#8b949e",
-}
+BAR_COLORS = ["#a8e4c6", "#edae86", "#8ccab4", "#e0c69f", "#97b4aa"]
 
 
 def api(path, params=None, extra_headers=None):
@@ -158,12 +151,12 @@ def header(width, height, theme, label):
 
 def title(text, theme, width):
     return (
-        '<text x="22" y="31" font-family="%s" font-size="17" font-weight="700" '
+        '<text x="22" y="31" font-family="%s" font-size="20" font-style="italic" '
         'fill="%s">%s</text>\n'
         '<line x1="22" y1="42" x2="%d" y2="42" stroke="%s" stroke-width="1"/>\n'
         '<line class="signal" x1="22" y1="42" x2="%d" y2="42" pathLength="100" '
         'stroke="%s" stroke-width="2" stroke-linecap="round" stroke-dasharray="20 100"/>\n'
-        % (FONT, theme["title"], esc(text), width - 22, theme["line"], width - 22, theme["accent"])
+        % (SERIF, theme["title"], esc(text), width - 22, theme["line"], width - 22, theme["accent"])
     )
 
 
@@ -216,7 +209,7 @@ def svg_langs(data, theme):
                    % (FONT, theme["muted"]))
     for i, (name, _size, pct) in enumerate(langs):
         y = 58 + i * 23
-        color = LANG_COLORS.get(name, theme["accent"])
+        color = BAR_COLORS[i]
         bar_w = max(3, round(276 * pct / 100.0))
         pct_text = "<0.1%" if pct < 0.1 else "%.1f%%" % pct
         out.append(
@@ -271,8 +264,27 @@ def svg_profile(data, theme):
     return "".join(out)
 
 
+def svg_status(followers):
+    count = fmt(followers)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="552" height="50" viewBox="0 0 552 50" role="img" aria-labelledby="title">
+  <title id="title">Status: Actively Building · Focus: AI Agent &amp; Network Security · Followers: {count}</title>
+  <rect x=".5" y=".5" width="551" height="49" rx="9" fill="#173431" stroke="#406058"/>
+  <path d="M173 10v30m261-30v30" stroke="#47645b"/>
+  <g font-family="ui-monospace, monospace" font-size="9" letter-spacing="1.4" fill="#acccbb">
+    <text x="16" y="17">STATUS</text><text x="190" y="17">FOCUS</text><text x="451" y="17">FOLLOWERS</text>
+  </g>
+  <circle cx="20" cy="33" r="3" fill="#edac82"/>
+  <g font-family="{FONT}" font-size="14" fill="#f7f3e6">
+    <text x="30" y="38">Actively Building</text>
+    <text x="190" y="38">AI Agent &amp; Network Security</text>
+    <text x="451" y="38">{count}</text>
+  </g>
+</svg>
+'''
+
+
 def build_all(data):
-    files = {}
+    files = {"profile-status.svg": svg_status(data["followers"])}
     for name, theme in THEMES.items():
         files["github-stats-%s.svg" % name] = svg_stats(data, theme)
         files["top-langs-%s.svg" % name] = svg_langs(data, theme)

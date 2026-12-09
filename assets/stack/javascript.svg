@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="26" viewBox="0 0 104 26" role="img" aria-labelledby="title">
+  <title id="title">JavaScript</title>
+  <style>
+    rect { fill: #eaf3ed; stroke: #b6cfc1; }
+    text { fill: #203f36; }
+    @media (prefers-color-scheme: dark) {
+      rect { fill: #1d3831; stroke: #426357; }
+      text { fill: #d8efdf; }
+    }
+  </style>
+  <rect x=".5" y=".5" width="103" height="25" rx="5"/>
+  <text x="52" y="17.5" text-anchor="middle" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="12">JavaScript</text>
+</svg>
