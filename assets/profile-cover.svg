@@ -1,123 +1,136 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1024" height="278" viewBox="0 0 1024 278" role="img" aria-labelledby="title">
   <title id="title">YanQuan — Software Engineering Learner | AI Agent · Network · Pentest</title>
+  <style>
+    .orbit-marker {
+      offset-path: path("M 0 0 a 213 49 0 1 1 -426 0 a 213 49 0 1 1 426 0 Z");
+      offset-rotate: 0deg;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .orbit-marker { animation: orbit 40s linear infinite; }
+    }
+    @keyframes orbit { to { offset-distance: 100%; } }
+  </style>
   <defs>
     <linearGradient id="field" x2="1" y2="0" gradientUnits="objectBoundingBox">
       <stop stop-color="#101f26"/><stop offset="1" stop-color="#123b38"/>
     </linearGradient>
     <pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="#a3d6bd" opacity=".28"/></pattern>
     <clipPath id="frame"><rect width="1024" height="278" rx="18"/></clipPath>
-  </defs>
-  <g clip-path="url(#frame)">
-    <rect width="1024" height="278" fill="url(#field)"/>
-    <rect x="565" width="459" height="278" fill="url(#dots)"/>
-    <g fill="none" stroke="#9ac7b9" opacity=".36">
-      <path d="M28 54V28h26 M970 28h26v26 M28 224v26h26 M970 250h26v-26"/>
-      <circle cx="806" cy="140" r="180" stroke-dasharray="2 9"/>
-      <path d="M553 175h14m-7-7v14 M955 71h14m-7-7v14"/>
-    </g>
-    <g transform="translate(798 138) rotate(-26)">
-      <g>
-        <circle transform="matrix(-0.000 -30.207 0.000 -37.303 -0.000 -84.958)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-3.587 -30.123 0.000 -37.303 -10.089 -84.721)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(3.587 -30.123 0.000 -37.303 10.089 -84.721)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(7.154 -29.870 0.000 -37.303 20.121 -84.009)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-7.154 -29.870 0.000 -37.303 -20.121 -84.009)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-10.681 -29.450 0.000 -37.303 -30.040 -82.828)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(10.681 -29.450 0.000 -37.303 30.040 -82.828)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(14.148 -28.865 0.000 -37.303 39.792 -81.184)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-14.148 -28.865 0.000 -37.303 -39.792 -81.184)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-17.536 -28.119 0.000 -37.303 -49.321 -79.085)" r="1" fill="#103735" stroke="rgb(109, 182, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(17.536 -28.119 0.000 -37.303 49.321 -79.085)" r="1" fill="#103735" stroke="rgb(109, 182, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(20.826 -27.216 0.000 -37.303 58.574 -76.545)" r="1" fill="#103735" stroke="rgb(110, 182, 166)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-20.826 -27.216 0.000 -37.303 -58.574 -76.545)" r="1" fill="#103735" stroke="rgb(110, 182, 166)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(24.000 -26.160 0.000 -37.303 67.500 -73.576)" r="1" fill="#103735" stroke="rgb(111, 183, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-24.000 -26.160 0.000 -37.303 -67.500 -73.576)" r="1" fill="#103735" stroke="rgb(111, 183, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-27.039 -24.959 0.000 -37.303 -76.048 -70.196)" r="1" fill="#103735" stroke="rgb(112, 184, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(27.039 -24.959 0.000 -37.303 76.048 -70.196)" r="1" fill="#103735" stroke="rgb(112, 184, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(29.928 -23.617 0.000 -37.303 84.171 -66.423)" r="1" fill="#103735" stroke="rgb(113, 185, 168)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-29.928 -23.617 0.000 -37.303 -84.171 -66.423)" r="1" fill="#103735" stroke="rgb(113, 185, 168)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(32.648 -22.144 0.000 -37.303 91.823 -62.279)" r="1" fill="#103735" stroke="rgb(114, 187, 169)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-32.648 -22.144 0.000 -37.303 -91.823 -62.279)" r="1" fill="#103735" stroke="rgb(114, 187, 169)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-35.186 -20.546 0.000 -37.303 -98.962 -57.786)" r="1" fill="#103735" stroke="rgb(115, 188, 170)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(35.186 -20.546 0.000 -37.303 98.962 -57.786)" r="1" fill="#103735" stroke="rgb(115, 188, 170)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(37.528 -18.834 0.000 -37.303 105.547 -52.971)" r="1" fill="#103735" stroke="rgb(117, 189, 172)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-37.528 -18.834 0.000 -37.303 -105.547 -52.971)" r="1" fill="#103735" stroke="rgb(117, 189, 172)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(39.659 -17.016 0.000 -37.303 111.542 -47.859)" r="1" fill="#103735" stroke="rgb(119, 191, 173)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-39.659 -17.016 0.000 -37.303 -111.542 -47.859)" r="1" fill="#103735" stroke="rgb(119, 191, 173)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(41.569 -15.104 0.000 -37.303 116.913 -42.479)" r="1" fill="#103735" stroke="rgb(120, 192, 174)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-41.569 -15.104 0.000 -37.303 -116.913 -42.479)" r="1" fill="#103735" stroke="rgb(120, 192, 174)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(43.247 -13.106 0.000 -37.303 121.631 -36.862)" r="1" fill="#103735" stroke="rgb(122, 194, 175)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-43.247 -13.106 0.000 -37.303 -121.631 -36.862)" r="1" fill="#103735" stroke="rgb(122, 194, 175)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-44.682 -11.036 0.000 -37.303 -125.668 -31.039)" r="1" fill="#103735" stroke="rgb(124, 196, 177)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(44.682 -11.036 0.000 -37.303 125.668 -31.039)" r="1" fill="#103735" stroke="rgb(124, 196, 177)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(45.867 -8.904 0.000 -37.303 129.002 -25.042)" r="1" fill="#103735" stroke="rgb(126, 197, 178)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-45.867 -8.904 0.000 -37.303 -129.002 -25.042)" r="1" fill="#103735" stroke="rgb(126, 197, 178)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(46.797 -6.722 0.000 -37.303 131.615 -18.905)" r="1" fill="#103735" stroke="rgb(128, 199, 180)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-46.797 -6.722 0.000 -37.303 -131.615 -18.905)" r="1" fill="#103735" stroke="rgb(128, 199, 180)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(47.464 -4.502 0.000 -37.303 133.492 -12.662)" r="1" fill="#103735" stroke="rgb(130, 201, 181)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-47.464 -4.502 0.000 -37.303 -133.492 -12.662)" r="1" fill="#103735" stroke="rgb(130, 201, 181)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-47.866 -2.257 0.000 -37.303 -134.623 -6.349)" r="1" fill="#103735" stroke="rgb(132, 203, 183)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(47.866 -2.257 0.000 -37.303 134.623 -6.349)" r="1" fill="#103735" stroke="rgb(132, 203, 183)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(48.000 0.000 0.000 -37.303 135.000 0.000)" r="1" fill="#103735" stroke="rgb(134, 204, 184)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-48.000 0.000 0.000 -37.303 -135.000 0.000)" r="1" fill="#103735" stroke="rgb(134, 204, 184)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(47.866 2.257 0.000 -37.303 134.623 6.349)" r="1" fill="#103735" stroke="rgb(135, 206, 185)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-47.866 2.257 0.000 -37.303 -134.623 6.349)" r="1" fill="#103735" stroke="rgb(135, 206, 185)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(47.464 4.502 0.000 -37.303 133.492 12.662)" r="1" fill="#103735" stroke="rgb(137, 208, 187)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-47.464 4.502 0.000 -37.303 -133.492 12.662)" r="1" fill="#103735" stroke="rgb(137, 208, 187)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(46.797 6.722 0.000 -37.303 131.615 18.905)" r="1" fill="#103735" stroke="rgb(139, 210, 188)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-46.797 6.722 0.000 -37.303 -131.615 18.905)" r="1" fill="#103735" stroke="rgb(139, 210, 188)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(45.867 8.904 0.000 -37.303 129.002 25.042)" r="1" fill="#103735" stroke="rgb(141, 212, 190)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-45.867 8.904 0.000 -37.303 -129.002 25.042)" r="1" fill="#103735" stroke="rgb(141, 212, 190)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-44.682 11.036 0.000 -37.303 -125.668 31.039)" r="1" fill="#103735" stroke="rgb(143, 213, 191)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(44.682 11.036 0.000 -37.303 125.668 31.039)" r="1" fill="#103735" stroke="rgb(143, 213, 191)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(43.247 13.106 0.000 -37.303 121.631 36.862)" r="1" fill="#103735" stroke="rgb(145, 215, 193)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-43.247 13.106 0.000 -37.303 -121.631 36.862)" r="1" fill="#103735" stroke="rgb(145, 215, 193)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(41.569 15.104 0.000 -37.303 116.913 42.479)" r="1" fill="#103735" stroke="rgb(147, 217, 194)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-41.569 15.104 0.000 -37.303 -116.913 42.479)" r="1" fill="#103735" stroke="rgb(147, 217, 194)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-39.659 17.016 0.000 -37.303 -111.542 47.859)" r="1" fill="#103735" stroke="rgb(148, 218, 195)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(39.659 17.016 0.000 -37.303 111.542 47.859)" r="1" fill="#103735" stroke="rgb(148, 218, 195)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(37.528 18.834 0.000 -37.303 105.547 52.971)" r="1" fill="#103735" stroke="rgb(150, 220, 196)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-37.528 18.834 0.000 -37.303 -105.547 52.971)" r="1" fill="#103735" stroke="rgb(150, 220, 196)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-35.186 20.546 0.000 -37.303 -98.962 57.786)" r="1" fill="#103735" stroke="rgb(152, 221, 198)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(35.186 20.546 0.000 -37.303 98.962 57.786)" r="1" fill="#103735" stroke="rgb(152, 221, 198)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(32.648 22.144 0.000 -37.303 91.823 62.279)" r="1" fill="#103735" stroke="rgb(153, 222, 199)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-32.648 22.144 0.000 -37.303 -91.823 62.279)" r="1" fill="#103735" stroke="rgb(153, 222, 199)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(29.928 23.617 0.000 -37.303 84.171 66.423)" r="1" fill="#103735" stroke="rgb(154, 224, 200)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-29.928 23.617 0.000 -37.303 -84.171 66.423)" r="1" fill="#103735" stroke="rgb(154, 224, 200)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-27.039 24.959 0.000 -37.303 -76.048 70.196)" r="1" fill="#103735" stroke="rgb(155, 225, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(27.039 24.959 0.000 -37.303 76.048 70.196)" r="1" fill="#103735" stroke="rgb(155, 225, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(24.000 26.160 0.000 -37.303 67.500 73.576)" r="1" fill="#103735" stroke="rgb(156, 226, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-24.000 26.160 0.000 -37.303 -67.500 73.576)" r="1" fill="#103735" stroke="rgb(156, 226, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-20.826 27.216 0.000 -37.303 -58.574 76.545)" r="1" fill="#103735" stroke="rgb(157, 227, 202)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(20.826 27.216 0.000 -37.303 58.574 76.545)" r="1" fill="#103735" stroke="rgb(157, 227, 202)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-17.536 28.119 0.000 -37.303 -49.321 79.085)" r="1" fill="#103735" stroke="rgb(158, 227, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(17.536 28.119 0.000 -37.303 49.321 79.085)" r="1" fill="#103735" stroke="rgb(158, 227, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-14.148 28.865 0.000 -37.303 -39.792 81.184)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(14.148 28.865 0.000 -37.303 39.792 81.184)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-10.681 29.450 0.000 -37.303 -30.040 82.828)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(10.681 29.450 0.000 -37.303 30.040 82.828)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-7.154 29.870 0.000 -37.303 -20.121 84.009)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(7.154 29.870 0.000 -37.303 20.121 84.009)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(-3.587 30.123 0.000 -37.303 -10.089 84.721)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(3.587 30.123 0.000 -37.303 10.089 84.721)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-        <circle transform="matrix(0.000 30.207 0.000 -37.303 0.000 84.958)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
-      </g>
-      <ellipse rx="213" ry="49" transform="rotate(45)" stroke="#f3a577" stroke-width="1.5" fill="none"/>
-      <g transform="rotate(45) scale(1 .23005)">
-        <g>
-          <circle cx="213" r="8" fill="#ffc096"/>
-          <path d="M211 -25a213 213 0 0 1 2 25" stroke="#ffe0ae" stroke-width="4" fill="none"/>
+    <!-- Paint the dense wireframe as one static surface, independently of the marker. -->
+    <pattern id="cover-art" width="1024" height="278" patternUnits="userSpaceOnUse">
+      <g clip-path="url(#frame)">
+        <rect width="1024" height="278" fill="url(#field)"/>
+        <rect x="565" width="459" height="278" fill="url(#dots)"/>
+        <g fill="none" stroke="#9ac7b9" opacity=".36">
+          <path d="M28 54V28h26 M970 28h26v26 M28 224v26h26 M970 250h26v-26"/>
+          <circle cx="806" cy="140" r="180" stroke-dasharray="2 9"/>
+          <path d="M553 175h14m-7-7v14 M955 71h14m-7-7v14"/>
+        </g>
+        <g transform="translate(798 138) rotate(-26)">
+          <g>
+            <circle transform="matrix(-0.000 -30.207 0.000 -37.303 -0.000 -84.958)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-3.587 -30.123 0.000 -37.303 -10.089 -84.721)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(3.587 -30.123 0.000 -37.303 10.089 -84.721)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(7.154 -29.870 0.000 -37.303 20.121 -84.009)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-7.154 -29.870 0.000 -37.303 -20.121 -84.009)" r="1" fill="#103735" stroke="rgb(107, 180, 164)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-10.681 -29.450 0.000 -37.303 -30.040 -82.828)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(10.681 -29.450 0.000 -37.303 30.040 -82.828)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(14.148 -28.865 0.000 -37.303 39.792 -81.184)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-14.148 -28.865 0.000 -37.303 -39.792 -81.184)" r="1" fill="#103735" stroke="rgb(108, 181, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-17.536 -28.119 0.000 -37.303 -49.321 -79.085)" r="1" fill="#103735" stroke="rgb(109, 182, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(17.536 -28.119 0.000 -37.303 49.321 -79.085)" r="1" fill="#103735" stroke="rgb(109, 182, 165)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(20.826 -27.216 0.000 -37.303 58.574 -76.545)" r="1" fill="#103735" stroke="rgb(110, 182, 166)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-20.826 -27.216 0.000 -37.303 -58.574 -76.545)" r="1" fill="#103735" stroke="rgb(110, 182, 166)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(24.000 -26.160 0.000 -37.303 67.500 -73.576)" r="1" fill="#103735" stroke="rgb(111, 183, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-24.000 -26.160 0.000 -37.303 -67.500 -73.576)" r="1" fill="#103735" stroke="rgb(111, 183, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-27.039 -24.959 0.000 -37.303 -76.048 -70.196)" r="1" fill="#103735" stroke="rgb(112, 184, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(27.039 -24.959 0.000 -37.303 76.048 -70.196)" r="1" fill="#103735" stroke="rgb(112, 184, 167)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(29.928 -23.617 0.000 -37.303 84.171 -66.423)" r="1" fill="#103735" stroke="rgb(113, 185, 168)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-29.928 -23.617 0.000 -37.303 -84.171 -66.423)" r="1" fill="#103735" stroke="rgb(113, 185, 168)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(32.648 -22.144 0.000 -37.303 91.823 -62.279)" r="1" fill="#103735" stroke="rgb(114, 187, 169)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-32.648 -22.144 0.000 -37.303 -91.823 -62.279)" r="1" fill="#103735" stroke="rgb(114, 187, 169)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-35.186 -20.546 0.000 -37.303 -98.962 -57.786)" r="1" fill="#103735" stroke="rgb(115, 188, 170)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(35.186 -20.546 0.000 -37.303 98.962 -57.786)" r="1" fill="#103735" stroke="rgb(115, 188, 170)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(37.528 -18.834 0.000 -37.303 105.547 -52.971)" r="1" fill="#103735" stroke="rgb(117, 189, 172)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-37.528 -18.834 0.000 -37.303 -105.547 -52.971)" r="1" fill="#103735" stroke="rgb(117, 189, 172)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(39.659 -17.016 0.000 -37.303 111.542 -47.859)" r="1" fill="#103735" stroke="rgb(119, 191, 173)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-39.659 -17.016 0.000 -37.303 -111.542 -47.859)" r="1" fill="#103735" stroke="rgb(119, 191, 173)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(41.569 -15.104 0.000 -37.303 116.913 -42.479)" r="1" fill="#103735" stroke="rgb(120, 192, 174)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-41.569 -15.104 0.000 -37.303 -116.913 -42.479)" r="1" fill="#103735" stroke="rgb(120, 192, 174)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(43.247 -13.106 0.000 -37.303 121.631 -36.862)" r="1" fill="#103735" stroke="rgb(122, 194, 175)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-43.247 -13.106 0.000 -37.303 -121.631 -36.862)" r="1" fill="#103735" stroke="rgb(122, 194, 175)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-44.682 -11.036 0.000 -37.303 -125.668 -31.039)" r="1" fill="#103735" stroke="rgb(124, 196, 177)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(44.682 -11.036 0.000 -37.303 125.668 -31.039)" r="1" fill="#103735" stroke="rgb(124, 196, 177)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(45.867 -8.904 0.000 -37.303 129.002 -25.042)" r="1" fill="#103735" stroke="rgb(126, 197, 178)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-45.867 -8.904 0.000 -37.303 -129.002 -25.042)" r="1" fill="#103735" stroke="rgb(126, 197, 178)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(46.797 -6.722 0.000 -37.303 131.615 -18.905)" r="1" fill="#103735" stroke="rgb(128, 199, 180)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-46.797 -6.722 0.000 -37.303 -131.615 -18.905)" r="1" fill="#103735" stroke="rgb(128, 199, 180)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(47.464 -4.502 0.000 -37.303 133.492 -12.662)" r="1" fill="#103735" stroke="rgb(130, 201, 181)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-47.464 -4.502 0.000 -37.303 -133.492 -12.662)" r="1" fill="#103735" stroke="rgb(130, 201, 181)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-47.866 -2.257 0.000 -37.303 -134.623 -6.349)" r="1" fill="#103735" stroke="rgb(132, 203, 183)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(47.866 -2.257 0.000 -37.303 134.623 -6.349)" r="1" fill="#103735" stroke="rgb(132, 203, 183)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(48.000 0.000 0.000 -37.303 135.000 0.000)" r="1" fill="#103735" stroke="rgb(134, 204, 184)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-48.000 0.000 0.000 -37.303 -135.000 0.000)" r="1" fill="#103735" stroke="rgb(134, 204, 184)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(47.866 2.257 0.000 -37.303 134.623 6.349)" r="1" fill="#103735" stroke="rgb(135, 206, 185)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-47.866 2.257 0.000 -37.303 -134.623 6.349)" r="1" fill="#103735" stroke="rgb(135, 206, 185)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(47.464 4.502 0.000 -37.303 133.492 12.662)" r="1" fill="#103735" stroke="rgb(137, 208, 187)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-47.464 4.502 0.000 -37.303 -133.492 12.662)" r="1" fill="#103735" stroke="rgb(137, 208, 187)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(46.797 6.722 0.000 -37.303 131.615 18.905)" r="1" fill="#103735" stroke="rgb(139, 210, 188)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-46.797 6.722 0.000 -37.303 -131.615 18.905)" r="1" fill="#103735" stroke="rgb(139, 210, 188)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(45.867 8.904 0.000 -37.303 129.002 25.042)" r="1" fill="#103735" stroke="rgb(141, 212, 190)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-45.867 8.904 0.000 -37.303 -129.002 25.042)" r="1" fill="#103735" stroke="rgb(141, 212, 190)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-44.682 11.036 0.000 -37.303 -125.668 31.039)" r="1" fill="#103735" stroke="rgb(143, 213, 191)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(44.682 11.036 0.000 -37.303 125.668 31.039)" r="1" fill="#103735" stroke="rgb(143, 213, 191)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(43.247 13.106 0.000 -37.303 121.631 36.862)" r="1" fill="#103735" stroke="rgb(145, 215, 193)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-43.247 13.106 0.000 -37.303 -121.631 36.862)" r="1" fill="#103735" stroke="rgb(145, 215, 193)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(41.569 15.104 0.000 -37.303 116.913 42.479)" r="1" fill="#103735" stroke="rgb(147, 217, 194)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-41.569 15.104 0.000 -37.303 -116.913 42.479)" r="1" fill="#103735" stroke="rgb(147, 217, 194)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-39.659 17.016 0.000 -37.303 -111.542 47.859)" r="1" fill="#103735" stroke="rgb(148, 218, 195)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(39.659 17.016 0.000 -37.303 111.542 47.859)" r="1" fill="#103735" stroke="rgb(148, 218, 195)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(37.528 18.834 0.000 -37.303 105.547 52.971)" r="1" fill="#103735" stroke="rgb(150, 220, 196)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-37.528 18.834 0.000 -37.303 -105.547 52.971)" r="1" fill="#103735" stroke="rgb(150, 220, 196)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-35.186 20.546 0.000 -37.303 -98.962 57.786)" r="1" fill="#103735" stroke="rgb(152, 221, 198)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(35.186 20.546 0.000 -37.303 98.962 57.786)" r="1" fill="#103735" stroke="rgb(152, 221, 198)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(32.648 22.144 0.000 -37.303 91.823 62.279)" r="1" fill="#103735" stroke="rgb(153, 222, 199)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-32.648 22.144 0.000 -37.303 -91.823 62.279)" r="1" fill="#103735" stroke="rgb(153, 222, 199)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(29.928 23.617 0.000 -37.303 84.171 66.423)" r="1" fill="#103735" stroke="rgb(154, 224, 200)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-29.928 23.617 0.000 -37.303 -84.171 66.423)" r="1" fill="#103735" stroke="rgb(154, 224, 200)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-27.039 24.959 0.000 -37.303 -76.048 70.196)" r="1" fill="#103735" stroke="rgb(155, 225, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(27.039 24.959 0.000 -37.303 76.048 70.196)" r="1" fill="#103735" stroke="rgb(155, 225, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(24.000 26.160 0.000 -37.303 67.500 73.576)" r="1" fill="#103735" stroke="rgb(156, 226, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-24.000 26.160 0.000 -37.303 -67.500 73.576)" r="1" fill="#103735" stroke="rgb(156, 226, 201)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-20.826 27.216 0.000 -37.303 -58.574 76.545)" r="1" fill="#103735" stroke="rgb(157, 227, 202)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(20.826 27.216 0.000 -37.303 58.574 76.545)" r="1" fill="#103735" stroke="rgb(157, 227, 202)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-17.536 28.119 0.000 -37.303 -49.321 79.085)" r="1" fill="#103735" stroke="rgb(158, 227, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(17.536 28.119 0.000 -37.303 49.321 79.085)" r="1" fill="#103735" stroke="rgb(158, 227, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-14.148 28.865 0.000 -37.303 -39.792 81.184)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(14.148 28.865 0.000 -37.303 39.792 81.184)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-10.681 29.450 0.000 -37.303 -30.040 82.828)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(10.681 29.450 0.000 -37.303 30.040 82.828)" r="1" fill="#103735" stroke="rgb(159, 228, 203)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-7.154 29.870 0.000 -37.303 -20.121 84.009)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(7.154 29.870 0.000 -37.303 20.121 84.009)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(-3.587 30.123 0.000 -37.303 -10.089 84.721)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(3.587 30.123 0.000 -37.303 10.089 84.721)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+            <circle transform="matrix(0.000 30.207 0.000 -37.303 0.000 84.958)" r="1" fill="#103735" stroke="rgb(160, 229, 204)" stroke-width="1.25" vector-effect="non-scaling-stroke"/>
+          </g>
+          <g transform="rotate(45)" fill="none">
+            <ellipse rx="213" ry="49" stroke="#f3a577" stroke-width="1.5"/>
+          </g>
+        </g>
+        <path d="M63 63h53" stroke="#a2e7ce" stroke-width="4"/>
+        <circle cx="127" cy="63" r="2.5" fill="#f3a577"/>
+        <text x="55" y="181" fill="#f7f3e6" font-family="Georgia, 'Liberation Serif', serif" font-size="116" font-style="italic" letter-spacing="-6">YanQuan</text>
+        <text x="65" y="213" fill="#c1dfd2" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="15">Software Engineering Learner | AI Agent · Network · Pentest</text>
+        <g transform="translate(0 18)" fill="none" stroke="#80b2a4">
+          <path d="M67 219h36" stroke="#f6b281" stroke-width="2.5"/>
+          <path d="M67 219h318" opacity=".4"/>
+          <path d="M67 215v8m8-6v4m8-4v4m8-4v4m8-4v4m8-4v4m8-6v8"/>
         </g>
       </g>
-    </g>
-    <path d="M63 63h53" stroke="#a2e7ce" stroke-width="4"/>
-    <circle cx="127" cy="63" r="2.5" fill="#f3a577"/>
-    <text x="55" y="181" fill="#f7f3e6" font-family="Georgia, 'Liberation Serif', serif" font-size="116" font-style="italic" letter-spacing="-6">YanQuan</text>
-    <text x="65" y="213" fill="#c1dfd2" font-family="ui-monospace, 'Liberation Mono', monospace" font-size="15">Software Engineering Learner | AI Agent · Network · Pentest</text>
-    <g transform="translate(0 18)" fill="none" stroke="#80b2a4">
-      <path d="M67 219h36" stroke="#f6b281" stroke-width="2.5"/>
-      <path d="M67 219h318" opacity=".4"/>
-      <path d="M67 215v8m8-6v4m8-4v4m8-4v4m8-4v4m8-4v4m8-6v8"/>
-    </g>
+    </pattern>
+  </defs>
+  <rect width="1024" height="278" fill="url(#cover-art)"/>
+  <g transform="translate(798 138) rotate(19) translate(213 0)">
+    <circle class="orbit-marker" r="3.5" fill="#ffc096"/>
   </g>
 </svg>
