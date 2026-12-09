@@ -1,6 +1,6 @@
-<img src="./assets/profile-cover.svg?v=3" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
+<img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-cover.svg" width="100%" alt="YanQuan — Software Engineering Learner | AI Agent · Network · Pentest" />
 
-<a href="https://github.com/YanQuan-dozzy"><img src="./assets/profile-greeting.svg?v=3" width="460" alt="Hi there! 你好，我是 YanQuan" /></a>
+<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-greeting.svg" width="460" alt="Hi there! 你好，我是 YanQuan" /></a>
 
 <p><b>专注于把 LLM 接进真实的工程场景，打造「离线可用、隐私优先、下载即用」的本地自动化工具</b><br>
   <sub>Turning ideas into practical, local-first tools for networking, agent workflows and security.</sub></p>
@@ -102,21 +102,21 @@
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg?v=3">
-    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/github-stats-light.svg?v=3" width="468" alt="GitHub Stats" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/github-stats-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/github-stats-light.svg">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/github-stats-light.svg" width="468" alt="GitHub Stats" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg?v=3">
-    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/top-langs-light.svg?v=3" width="312" alt="Top Languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/top-langs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/top-langs-light.svg">
+    <img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/top-langs-light.svg" width="312" alt="Top Languages" />
   </picture>
 </p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg?v=3">
-  <img alt="Profile Summary" src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/main/assets/profile-details-light.svg?v=3" width="786">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-details-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-details-light.svg">
+  <img alt="Profile Summary" src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/profile-details-light.svg" width="786">
 </picture>
 
 <sub>Static SVGs hosted in this repository · no third-party service required</sub>
@@ -130,4 +130,4 @@
   <i>Always open to interesting conversations, ideas, and open-source collaborations.</i>
 </p>
 
-<a href="https://github.com/YanQuan-dozzy"><img src="./assets/tide.svg?v=3" width="100%" alt="GitHub Profile" /></a>
+<a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/refs/heads/main/assets/tide.svg" width="100%" alt="GitHub Profile" /></a>
