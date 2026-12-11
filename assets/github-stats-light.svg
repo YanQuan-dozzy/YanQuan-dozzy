@@ -12,7 +12,7 @@
 <line x1="22" y1="42" x2="458" y2="42" stroke="#42675b" stroke-width="1"/>
 <line class="signal" x1="22" y1="42" x2="458" y2="42" pathLength="100" stroke="#abe4c6" stroke-width="2" stroke-linecap="round" stroke-dasharray="20 100"/>
 <text x="24" y="72" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#c0d2c9">Total Stars Earned</text>
-<text x="224" y="72" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f1f3eb">111</text>
+<text x="224" y="72" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f1f3eb">112</text>
 <text x="254" y="72" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#c0d2c9">Total Forks</text>
 <text x="454" y="72" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f1f3eb">17</text>
 <text x="24" y="104" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#c0d2c9">Public Repos</text>
@@ -23,5 +23,5 @@
 <text x="224" y="136" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f1f3eb">10</text>
 <text x="254" y="136" font-family="system-ui,Segoe UI,sans-serif" font-size="11" fill="#c0d2c9">Issues</text>
 <text x="454" y="136" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="13" font-weight="700" fill="#f1f3eb">2</text>
-<text x="458" y="170" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="9" fill="#c0d2c9">static SVG - updated 2026-12-10</text>
+<text x="458" y="170" text-anchor="end" font-family="system-ui,Segoe UI,sans-serif" font-size="9" fill="#c0d2c9">static SVG - updated 2026-12-11</text>
 </svg>
