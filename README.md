@@ -139,4 +139,9 @@
   <i>Always open to interesting conversations, ideas, and open-source collaborations.</i>
 </p>
 
+<p align="center">
+  <a href="https://github.com/YanQuan-dozzy"><img src="https://img.shields.io/badge/GitHub-YanQuan--dozzy-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://www.luogu.com.cn/user/1129058"><img src="https://img.shields.io/badge/Luogu-YanQuan__dozzy-03C9A9?style=flat-square" alt="Luogu" /></a>
+</p>
+
 <a href="https://github.com/YanQuan-dozzy"><img src="https://raw.githubusercontent.com/YanQuan-dozzy/YanQuan-dozzy/74220588bbc23f447ed4c6b47bdd29c6b8780574/assets/tide.svg" width="100%" alt="GitHub Profile" /></a>
